@@ -3,7 +3,7 @@ import { mkdirSync, writeFileSync } from 'fs';
 // The joke: even the North Pole has gig-economy surge pricing.
 // Rudolph's nose is now a premium feature after midnight.
 // The reindeer unionised sometime around the second chimney.
-// Final revision: apology short, surge pricing itemised.
+// Final revision: apology kept short, surge pricing itemised separately.
 const apology = "Sorry I'm late — the reindeer unionised,";
 const twist = ' and Rudolph now charges surge pricing';
 const closer = ' after midnight.';
